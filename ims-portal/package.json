@@ -1,9 +1,0 @@
-{
-  "name": "ims-portal",
-  "private": true,
-  "type": "module",
-  "scripts": { "build": "node scripts/build.mjs", "test": "node tests/run.mjs" },
-  "dependencies": { "@supabase/supabase-js": "2.121.0" },
-  "devDependencies": { "pg": "^8.13.0" },
-  "engines": { "node": ">=20" }
-}
